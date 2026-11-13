@@ -1,4 +1,4 @@
-## Windows Server 2022 quraşdırılması
+## Windows Server 2022 quraşdırılmadan əvvəl parametrlərin təyini
 Burada Windows Server 2022 VMware Workstation üzərində addım-addım qurulmasını göstərəcəm.Məqsədimiz Domain Controller kimi istifadə edə biləcəyimiz Windows Server qurmaqdır.
 İSO faylını aşağıdakı keçiddən istifadə edərək yükləyə bilərsiniz.
 
@@ -23,6 +23,27 @@ Daha sonra quraşdıracağım OS seçirik.
 
 
 <img width="875" height="410" alt="image" src="https://github.com/user-attachments/assets/e63bc98f-411f-480e-9ceb-d7fc0107f3f4" />
+
+VM parametrləri son olaraq belədir:
+
+
+<img width="352" height="217" alt="image" src="https://github.com/user-attachments/assets/c7b4bcd8-8a56-405a-b3ee-eb0fad3ccf55" />
+
+
+## Windows Server 2019 Quraşdırılması
+
+Quraşdırma zamanı GUİ olması üçün 2 və ya 4-cü seçimi (Desktop Experience) seçmək lazımdır.
+
+
+<img width="1233" height="783" alt="image" src="https://github.com/user-attachments/assets/acb0d97d-6252-4883-b9b3-0c3f8f73a7f9" />
+
+
+Tam ekran görünüşü əldə etmək üçün "VMware tools" yükləyib restart edirik.
+
+<img width="738" height="453" alt="image" src="https://github.com/user-attachments/assets/0f2e412b-2add-4a77-8209-ce15c2526255" />
+
+
+
 
 
 
