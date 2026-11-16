@@ -51,7 +51,7 @@ Aşağıdakı parametrləri yətin edirik:
 
 <img width="839" height="199" alt="image" src="https://github.com/user-attachments/assets/33c704ff-62c9-42fa-b634-df17a6352c62" />
 
-Siyasətlərin DC tam oturması üçün:
+Siyasətlərin DC-a tam oturması üçün:
 ```
 gpupdate /force
 ```
