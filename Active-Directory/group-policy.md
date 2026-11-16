@@ -55,8 +55,5 @@ Siyasətlərin DC-a tam oturması üçün:
 ```
 gpupdate /force
 ```
-Siyasətlərə baxmaq üçün:
-```
-gpupdate /r
-```
+
 
