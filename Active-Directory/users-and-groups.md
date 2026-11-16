@@ -21,6 +21,7 @@ Domain User-lər:
 <img width="542" height="504" alt="image" src="https://github.com/user-attachments/assets/60a614ed-4735-4b7e-943e-dc03b1e3aa51" />
 
 Security Group-lar:
+
 <img width="696" height="471" alt="image" src="https://github.com/user-attachments/assets/14f7a256-d5fb-427d-9d38-6d8f537cd2e7" />
 
 Qrup üzvlərinin əlavə edilməsi:
