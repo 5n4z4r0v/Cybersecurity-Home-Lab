@@ -25,6 +25,7 @@ Security Group-lar:
 <img width="696" height="471" alt="image" src="https://github.com/user-attachments/assets/14f7a256-d5fb-427d-9d38-6d8f537cd2e7" />
 
 Qrup üzvlərinin əlavə edilməsi:
+
 <img width="565" height="320" alt="image" src="https://github.com/user-attachments/assets/4da5c0e4-9ab3-4957-8b7d-b5d3fdc38f23" />
 
 
