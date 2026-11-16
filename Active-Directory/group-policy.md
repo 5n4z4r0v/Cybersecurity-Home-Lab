@@ -17,7 +17,7 @@ Computer Configuration
 ```
 Və parametrləri aşağıdakı kimi təyin edirik:
 | Policy | Dəyər |
------------------
+|--------|-------|
 | Enforce password history | 	5 passwords |
 | Maximum password age | 90 days |
 | Minimum password age	| 1 day |
