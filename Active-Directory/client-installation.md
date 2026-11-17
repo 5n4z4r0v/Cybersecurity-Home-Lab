@@ -9,3 +9,8 @@ Aşağıdakı parametrlərlə Virtual maşın yaradırıq:
 | Disk | 60 GB |
 | Network Adapter |	VMnet2 |
 | Firmware	| BIOS və ya UEFI |
+
+**Diqqət:** Quraşdırma zamanı domain-ə qoşa bilmək üçün Pro (Education,Enterprise-da uyğundur.) versiyanı yükləyin.
+
+<img width="691" height="530" alt="image" src="https://github.com/user-attachments/assets/b81ef07a-4235-4885-93bf-515890fea7d7" />
+
