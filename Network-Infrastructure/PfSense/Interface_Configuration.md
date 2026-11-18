@@ -12,4 +12,5 @@
 
 <img width="704" height="270" alt="image" src="https://github.com/user-attachments/assets/ca2375bc-5e42-47d8-a6bb-a2d7bcb34ee1" />
 
+**QEYD:** LAN,MGMT,TESTING interfeysleri üçün DHCP enable eledik.Server interface-de ise disable.Cunki servere İP statik olaraq assign edirik.
 
