@@ -26,6 +26,8 @@ Hər bir şəbəkəni daha öncə VMware-də yaratmışdıq.
 
 ### MAC ünvanlara görə adapterlərin müəyyən edilməsi
 
+<img width="726" height="139" alt="image" src="https://github.com/user-attachments/assets/68f12cee-c3c8-4d96-bbf1-483b0added2c" />
+
 **VM-də adapterin MAC addresini öyrənmək üçün hər bir adaptri seçib advanced bölməsinə keçirik.**
 
 | MAC | VM Adapter  | FW interfeys | 
