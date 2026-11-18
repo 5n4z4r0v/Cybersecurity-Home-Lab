@@ -16,7 +16,11 @@ Bizim lab-da PfSense-in 5 interfeysi olacaq:
 PfSense VM-a network adapterlərin əlavə edilməsi:
 
 ```
-1.Edit virtual machine settings aç.
-2.Sol tərəfdə Network Adapter bölmələrini görəcəksən.
+1.Edit **virtual machine settings** aç.
+2.Sol tərəfdə **Network Adapter** bölməsinə keç.
 3.Hər adapteri aşağıdakı kimi təyin et.
 ```
+<img width="391" height="427" alt="image" src="https://github.com/user-attachments/assets/1bb83163-e634-4aca-a5d7-3ae84de47167" />
+
+Hər bir şəbəkəni daha öncə VMware-də yaratmışdıq.
+
