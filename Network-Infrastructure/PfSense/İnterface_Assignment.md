@@ -24,3 +24,13 @@ PfSense VM-a network adapterlərin əlavə edilməsi:
 
 Hər bir şəbəkəni daha öncə VMware-də yaratmışdıq.
 
+### MAC ünvanlara görə adapterlərin müəyyən edilməsi
+
+**VM-də adapterin MAC addresini öyrənmək üçün hər bir adaptri seçib advanced bölməsinə keçirik.**
+
+| MAC | VM Adapter  | FW interfeys | 
+|-----|-------------|--------------|
+| 00:0C:29:3D:F6:64 | Management | em1 |
+| 00:0C:29:3D:F6:6E | Server | em2 |
+| 00:0C:29:3D:F6:78 | Testing | em3 |
+| 00:0C:29:3D:F6:82 | LAN | em4 |
