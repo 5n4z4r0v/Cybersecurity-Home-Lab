@@ -59,3 +59,51 @@ Networks:
 172.16.0.0/12
 192.168.0.0/16
 ```
+
+
+İndi yaratdığımız alias-lardan istifadə edərək CLIENT01 → DC01 trafikini konkret Active Directory xidmətləri ilə məhdudlaşdıracağıq.
+
+### 1.AD_TCP_PORTS rule
+
+| Sahə | Dəyər |
+|------|-------|
+| Action | Pass |
+| Interface |	LAN (OPT3) |
+| Address Family | IPv4 |
+| Protocol | TCP |
+| Source | LAN net |
+| Destination |	Single host or alias |
+| Destination |	10.10.20.10 |
+| Destination Port | AD_TCP_PORTS |
+| Log |	Enable |
+| Description	| Allow CLIENT01 AD TCP Traffic |
+
+### 2. AD_UDP_PORTS qaydası
+
+| Sahə | Dəyər |
+|------|-------|
+| Action | Pass |
+| Interface	| LAN (OPT3) |
+| Address Family | IPv4 |
+| Protocol | UDP |
+| Source | LAN net | 
+| Destination |	10.10.20.10 |
+| Destination Port | AD_UDP_PORTS |
+| Log |	Enable |
+| Description |	Allow CLIENT01 AD UDP Traffic |
+
+
+### Allow LAN to Internet Only
+
+| Sahə | Dəyər |
+|------|-------|
+| Action | Pass |
+| Interface |	OPT3 |
+| Address Family | IPv4 |
+| Protocol | Any |
+| Source | OPT3 net |
+| Destination |	Invert Match aktiv |
+| Destination |	RFC1918_NETS |
+| Description |	Allow LAN to Internet Only |
+
+Bu qayda private IPv4 ünvanlarına deyil, digər IPv4 ünvanlarına çıxışa icazə verir.Və beləliklə digər daxili şəbəkələrə LAN şəbəkəsində giriş mümkün olmayacaq.
