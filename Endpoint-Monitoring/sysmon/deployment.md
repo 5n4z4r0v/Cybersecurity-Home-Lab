@@ -13,6 +13,6 @@ Windows-un standart Event Log mexanizmi ilə müqayisədə Sysmon daha detallı 
 | 22 | DNS Query |
 | 23, 26 | File Delete |
 
-1.Ilk olaraq sysmon-u Micorosoft-un rəsmi səhifəsindən yükləməliyik:[Sysmon download][https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon]
+1.Ilk olaraq sysmon-u Micorosoft-un rəsmi səhifəsindən yükləməliyik:(Symon Download)[https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon]
 
 
