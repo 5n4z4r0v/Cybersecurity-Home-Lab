@@ -93,7 +93,7 @@ Networks:
 | Description |	Allow CLIENT01 AD UDP Traffic |
 
 
-### Allow LAN to Internet Only
+### 3.Allow LAN to Internet Only
 
 | Sahə | Dəyər |
 |------|-------|
