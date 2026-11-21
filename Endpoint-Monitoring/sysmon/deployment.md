@@ -19,3 +19,19 @@ Windows-un standart Event Log mexanizmi ilə müqayisədə Sysmon daha detallı 
 2.Zip-dən çıxardıqdan sonra config faylini yaratmalıyıq,aşağıdakı github linkindən istifadə edərək hazır config faylını yükləyə bilərik. [Configuration File](https://gist.github.com/berthayes/7a709e6e2e3793ecf7db73c962786767#file-sysmonconfig-xml)
 
 
+3.Daha sonra Sysmon-un olduğu qovluqa gedərək sysmon-u quraşdıra bilərsiz.
+```
+cd C:\Sysmon
+.\Sysmon64.exe -accepteula -i C:\Sysmon\sysmonconfig.xml
+```
+
+Sysmon loglarına baxmaq üçün aşağıdakı iki üsuldan istifadə edə bilərsiniz.
+```
+Event Viewer → Applications and Services Logs → Microsoft → Windows → Sysmon → Operational
+```
+Get-WinEvent -LogName "Microsoft-Windows-Sysmon/Operational" -MaxEvents 10 |
+Select-Object TimeCreated, Id, ProviderName
+```
+
+```
+
