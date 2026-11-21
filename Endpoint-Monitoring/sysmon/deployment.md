@@ -29,9 +29,9 @@ Sysmon loglarına baxmaq üçün aşağıdakı iki üsuldan istifadə edə bilə
 ```
 Event Viewer → Applications and Services Logs → Microsoft → Windows → Sysmon → Operational
 ```
+
+```
 Get-WinEvent -LogName "Microsoft-Windows-Sysmon/Operational" -MaxEvents 10 |
 Select-Object TimeCreated, Id, ProviderName
-```
-
 ```
 
