@@ -16,3 +16,6 @@ Windows-un standart Event Log mexanizmi ilə müqayisədə Sysmon daha detallı 
 1.Ilk olaraq sysmon-u Micorosoft-un rəsmi səhifəsindən yükləməliyik: [Sysmon](https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon)
 
 
+2.Zip-dən çıxardıqdan sonra config faylini yaratmalıyıq,aşağıdakı github linkindən istifadə edərək hazır config faylını yükləyə bilərik. [Configuration File](https://gist.github.com/berthayes/7a709e6e2e3793ecf7db73c962786767#file-sysmonconfig-xml)
+
+
