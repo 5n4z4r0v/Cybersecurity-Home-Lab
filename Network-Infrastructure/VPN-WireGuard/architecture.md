@@ -3,6 +3,9 @@ Burada local PfSense firewall ilə Linode Ubuntu VPS arasında site-to-site VPN 
 
 ### VPN arxitekturası
 | VPN Technology | WireGuard |
+|----------------|-----------|
 | Transport Protocol | UDP |
+|--------------------|-----|
 | VPN Port | 51820 |
+|----------|-------|
 | VPN Subnet | 10.10.100.0/24 |
