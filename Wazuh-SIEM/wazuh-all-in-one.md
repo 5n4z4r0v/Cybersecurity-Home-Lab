@@ -22,3 +22,5 @@ Wazuh açıq mənbəli (open-source) SIEM (Security Information and Event Manage
 | Wazuh Server | Agentlərdən gələn məlumatları emal edir, dekoderlər (decoders) və qaydalar (rules) vasitəsilə analiz aparır. | 
 | Wazuh Indexer | OpenSearch əsaslı axtarış və indeksləmə mühərrikidir; Server-dən gələn alert-ləri JSON formatında saxlayır. | 
 | Wazuh Dashboard | Veb interfeysdir; alert-lərin vizuallaşdırılması, konfiqurasiya idarəetməsi və hesabatların çıxarılması üçün istifadə olunur. |
+
+Daha ətraflı məlumat üçün documentation-dan istifadə edə bilərsiniz: [Wazuh Documentation](https://documentation.wazuh.com/current/user-manual/wazuh-server-cluster/adding-new-server-nodes/all-in-one-deployment.html)
