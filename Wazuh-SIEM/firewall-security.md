@@ -1,4 +1,4 @@
-## Linode CLoud Firewall 
+## Linode Cloud Firewall 
 Bu mərhələdə yalnız Linode Cloud Firewall yaradacağıq və SSH girişini qoruyacağıq. Başqa heç bir portu hələ dəyişmirik.
 Linode Cloud Firewall VPS-in qarşısında işləyən firewall-dur. Ubuntu serverinə trafik çatmamışdan əvvəl onu filtrləyir.
 
