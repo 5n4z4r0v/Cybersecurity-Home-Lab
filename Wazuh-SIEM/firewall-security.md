@@ -18,7 +18,7 @@ Firewall configuration:
 
 <img width="1616" height="111" alt="image" src="https://github.com/user-attachments/assets/8fa54362-03fa-446f-a3da-999873109df8" />
 
-### SSH allow rule
+## 1.SSH allow rule
 Yaratdiğımız Wazuh Fw-da SSH yalnız bizim İP-den bağlanmaq üçün rule yazarıq(Çünki Fw yaradarkən inbound trafikə drop vermişdik):
 | Parametr |	Dəyər |
 |----------|--------|
@@ -39,3 +39,19 @@ Yaratdiğımız Wazuh Fw-da SSH yalnız bizim İP-den bağlanmaq üçün rule ya
 2. Wazuh Ubuntu serverini seç.
 3. Attach/Apply əməliyyatını təsdiqlə.
 ```
+
+## 1.HTTPS allow rule
+
+| Parametr | Dəyər |
+|----------|-------|
+| Label |	Allow-Wazuh-Dashboard |
+| Action | Accept |
+| Protocol | TCP |
+| Port | 443 |
+| Source | IPv4 |
+| Source Address | Public IP |
+| CIDR | /32 |
+
+
+<img width="1600" height="121" alt="image" src="https://github.com/user-attachments/assets/7ed29f48-0414-4832-9e11-42197688d50e" />
+
