@@ -31,3 +31,6 @@ Qaydaları yoxla:
 ```
 sudo ufw status verbose
 ```
+
+<img width="811" height="247" alt="image" src="https://github.com/user-attachments/assets/435e2e2b-1253-45fc-b016-fedb90208256" />
+
