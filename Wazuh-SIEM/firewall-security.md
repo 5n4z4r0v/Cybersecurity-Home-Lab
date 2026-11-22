@@ -29,3 +29,13 @@ Yaratdiğımız Wazuh Fw-da SSH yalnız bizim İP-den bağlanmaq üçün rule ya
 | Source | IPv4 |
 | Source Address | Public IP |
 | Netmask | / CIDR	/32 |
+
+
+<img width="566" height="893" alt="image" src="https://github.com/user-attachments/assets/b1439e57-e73b-4316-a511-6419d7087572" />
+
+### Firewall-u Linode-a attach etmək
+```
+1. wazuh-firewall səhifəsində Linodes bölməsini aç.
+2. Wazuh Ubuntu serverini seç.
+3. Attach/Apply əməliyyatını təsdiqlə.
+```
