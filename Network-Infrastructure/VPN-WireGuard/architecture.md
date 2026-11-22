@@ -7,3 +7,9 @@ Burada local PfSense firewall ilə Linode Ubuntu VPS arasında site-to-site VPN 
 | Transport Protocol | UDP |
 | VPN Port | 51820 |
 | VPN Subnet | 10.10.100.0/24 |
+
+### VPN IP addressing
+| Component | IP Address |
+|---|---|
+| Linode Ubuntu (wg0) | 10.10.100.1/24 |
+| pfSense WireGuard | 10.10.100.2/24 |
