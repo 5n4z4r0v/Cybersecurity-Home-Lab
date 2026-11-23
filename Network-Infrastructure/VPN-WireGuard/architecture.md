@@ -19,5 +19,5 @@ Burada local PfSense firewall ilə Linode Ubuntu VPS arasında site-to-site VPN 
 - pfSense VPN bağlantısını işə salır.
 - Linode Ubuntu, WireGuard son nöqtəsi kimi çıxış edir.
 - Davamlı Keepalive: 25 saniyə.
-- Yerli şəbəkələr VPS ilə şifrələnmiş WireGuard tuneli vasitəsilə əlaqə qurur.
+- Yerli şəbəkələr şifrələnmiş WireGuard tuneli vasitəsilə əlaqə qurur.
 
