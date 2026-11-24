@@ -1,4 +1,4 @@
-## Agent VPN integration
+## Agent integration over VPN
 Əvvəlcə PfSense-də 1515 və 1514 portları üçün yazdığımız firewall rule-in işləyib-işləmədiyini yoxlayaq:
 
 **DC01:**
