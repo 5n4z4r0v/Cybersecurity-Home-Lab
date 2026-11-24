@@ -17,6 +17,8 @@ Rəsmi wazuh manager-dən Wazuh-un versiyasına uyğun olaraq agent msi paketini
 
 
 GUİ ilə quraşdırma zamanı iki şey tələb olunur:
+
+
 <img width="391" height="343" alt="image" src="https://github.com/user-attachments/assets/f6b5d0a2-187e-40c4-989a-46c168cd6a55" />
 
 
