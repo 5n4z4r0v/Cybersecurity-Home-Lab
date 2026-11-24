@@ -42,3 +42,8 @@ Açılan menyuda:
 
 <img width="416" height="474" alt="image" src="https://github.com/user-attachments/assets/40301349-0f51-455f-befa-e42b3ba3d443" />
 
+
+Hər iki agenti endpoint-lərə quraşdırdıqdan sonra Wazuh dashboard-da Manage Agents hissədə hər iki agent-in vəziyyətinə baxa bilərik:
+<img width="1870" height="380" alt="image" src="https://github.com/user-attachments/assets/4bc384c7-bbeb-431e-9387-1869c9b0876d" />
+
+
