@@ -23,4 +23,4 @@ Aşağıda verilmiş hər iki qaydanı həm SERVER həm də LAN interface tətbi
 | Source | Single host: 10.10.20.10 və ya 10.10.10.100 |
 | Destination	| Single host: 10.10.100.1 |
 | Destination Port | 1515 |
-| Description	| Allow-DC01-Wazuh-1515 or Allow-DC01-Wazuh-1515 |
+| Description	| Allow-DC01-Wazuh-1515 or Allow-Client-Wazuh-1515 |
