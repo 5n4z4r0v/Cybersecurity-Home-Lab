@@ -38,3 +38,7 @@ Açılan menyuda:
 5. Agent yaradıldıqdan sonra E — Extract key seç.
 6. DC01 üçün yaradılmış Agent ID-ni daxil et.
 7. Ekranda göstərilən key-i kopyala.
+
+
+<img width="416" height="474" alt="image" src="https://github.com/user-attachments/assets/40301349-0f51-455f-befa-e42b3ba3d443" />
+
