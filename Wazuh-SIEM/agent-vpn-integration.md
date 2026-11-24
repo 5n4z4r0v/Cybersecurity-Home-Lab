@@ -14,3 +14,22 @@
 ### Wazuh agent-in quraşdırılması
 Quraşdırmanı həm DC01 həm də Client cihazında aşağıdakı qayda ilə həyata keçirə bilərik:
 Rəsmi wazuh manager-dən Wazuh-un versiyasına uyğun olaraq agent msi paketini yükləyə bilərik: [Wazuh Windows Agent Packages](https://documentation.wazuh.com/current/installation-guide/wazuh-agent/wazuh-agent-package-windows.html)
+
+
+GUİ ilə quraşdırma zamanı iki şey tələb olunur:
+<img width="391" height="343" alt="image" src="https://github.com/user-attachments/assets/f6b5d0a2-187e-40c4-989a-46c168cd6a55" />
+
+Manager IP olaraq linode ubuntu serverin wg0 interfeysinin IP adressini yəni 10.10.100.1 əlavə edəcik.
+
+1. Authentication key-in  yaradılması:
+```
+sudo /var/ossec/bin/manage_agents
+```
+Açılan menyuda:
+1. A — Add an agent seç.
+2. Agent name: DC01
+3. IP address: any
+4. Təsdiq üçün y daxil et.
+5. Agent yaradıldıqdan sonra E — Extract key seç.
+6. DC01 üçün yaradılmış Agent ID-ni daxil et.
+7. Ekranda göstərilən key-i kopyala.
