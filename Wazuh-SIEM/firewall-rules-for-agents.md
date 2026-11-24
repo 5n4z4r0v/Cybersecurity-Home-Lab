@@ -24,3 +24,11 @@ Aşağıda verilmiş hər iki qaydanı həm SERVER həm də LAN interface tətbi
 | Destination	| Single host: 10.10.100.1 |
 | Destination Port | 1515 |
 | Description	| Allow-DC01-Wazuh-1515 or Allow-Client-Wazuh-1515 |
+
+
+<img width="1131" height="215" alt="image" src="https://github.com/user-attachments/assets/26f1dcae-54a8-48b4-9168-4290c71dfbab" />
+
+
+<img width="1148" height="242" alt="image" src="https://github.com/user-attachments/assets/f8ba991c-c3fb-4223-9470-f3d996f184c4" />
+
+
