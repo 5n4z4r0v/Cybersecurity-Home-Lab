@@ -22,10 +22,12 @@ GUİ ilə quraşdırma zamanı iki şey tələb olunur:
 
 Manager IP olaraq linode ubuntu serverin wg0 interfeysinin IP adressini yəni 10.10.100.1 əlavə edəcik.
 
-1. Authentication key-in  yaradılması:
+**1. Authentication key-in  yaradılması:**
 ```
 sudo /var/ossec/bin/manage_agents
 ```
+
+
 Açılan menyuda:
 1. A — Add an agent seç.
 2. Agent name: DC01
