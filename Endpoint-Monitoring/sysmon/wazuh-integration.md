@@ -33,5 +33,7 @@ Restart-Service -Name WazuhSvc
 
 **Daha sonra agent logunda Sysmon kanalının analiz edildiyini yoxla:**
 ```
-Analyzing event log: 'Microsoft-Windows-Sysmon/Operational'
+Select-String `
+-Path "C:\Program Files (x86)\ossec-agent\ossec.log" `
+-Pattern "Sysmon"
 ```
