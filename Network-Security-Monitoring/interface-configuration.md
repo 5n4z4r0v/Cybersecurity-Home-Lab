@@ -13,3 +13,5 @@ Services → Suricata → Interfaces
 4.IPS Mode / Block Offenders funksiyasını aktivləşdirmə.
 5.Save et.
 ```
+
+<img width="1203" height="404" alt="image" src="https://github.com/user-attachments/assets/317b96a7-2d6d-447a-88a9-4cecca4f16be" />
