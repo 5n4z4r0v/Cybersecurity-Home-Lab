@@ -16,3 +16,6 @@ System → Package Manager → Available Packages
 2. Install düyməsinə bas.
 3. Təsdiq ekranında Confirm seç.
 4. Quraşdırılmanın tamamlanmasını gözlə.
+
+
+<img width="1213" height="375" alt="image" src="https://github.com/user-attachments/assets/95d8346b-38bd-4c65-9a97-049d38641ad8" />
